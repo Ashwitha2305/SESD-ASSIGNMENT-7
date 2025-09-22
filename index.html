@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mini Amazon - Patterns Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🛒 Mini Amazon - Patterns Demo</h1>
+</header>
+
+<div class="flex">
+  <!-- Products -->
+  <div id="products" class="container"></div>
+
+  <!-- Cart -->
+  <div id="cart-panel">
+    <h2>Cart</h2>
+    <div id="cartItems">Empty</div>
+    <p>Total: ₹<span id="total">0</span></p>
+    <button onclick="undoAction()">Undo</button>
+    <button onclick="redoAction()">Redo</button>
+    <br><br>
+    <button onclick="pay('wallet')">Pay with Wallet</button>
+    <button onclick="pay('card')">Pay with Card</button>
+    <button onclick="pay('upi')">Pay with UPI</button>
+    <div id="paymentResult"></div>
+  </div>
+</div>
+
+<div id="notifications"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
